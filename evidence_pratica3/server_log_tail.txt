@@ -1,0 +1,18 @@
+2026-07-24 15:30:05 | INFO | server | Inicializando servidor CoAP 'coap-iot-lab-node'...
+2026-07-24 15:30:26 | INFO | server | Inicializando servidor CoAP 'coap-iot-lab-node'...
+2026-07-24 15:30:26 | INFO | server | Servidor CoAP ativo em coap://192.168.1.8:5683
+2026-07-24 15:30:26 | INFO | server | Recursos principais registrados.
+2026-07-24 15:30:26 | INFO | server | Use Ctrl+C para encerrar.
+2026-07-24 15:30:28 | INFO | actuators.message | Mensagem exibida na tela: ola pratica 3
+2026-07-24 15:36:20 | INFO | server | Inicializando servidor CoAP 'coap-iot-lab-node'...
+2026-07-24 15:36:20 | INFO | server | Servidor CoAP ativo em coap://192.168.1.8:5683
+2026-07-24 15:36:20 | INFO | server | Recursos principais registrados.
+2026-07-24 15:36:20 | INFO | server | Use Ctrl+C para encerrar.
+2026-07-24 15:49:09 | INFO | actuators.message | Mensagem exibida na tela: ola
+2026-07-24 15:51:01 | INFO | actuators.message | Mensagem exibida na tela: raspbwrry
+2026-07-24 15:51:15 | INFO | actuators.message | Mensagem exibida na tela: raspbwrry
+2026-07-24 15:51:39 | INFO | actuators.message | Mensagem exibida na tela: 192.168.1.8
+2026-07-24 15:52:19 | INFO | actuators.message | Mensagem exibida na tela: teste
+2026-07-24 15:53:44 | INFO | actuators.log | Log registrado: teste
+2026-07-24 15:56:05 | INFO | actuators.message | Mensagem exibida na tela: Ola+Pratica3+CoAP
+2026-07-24 15:56:10 | INFO | actuators.log | Log registrado: Ola+Pratica3+CoAP

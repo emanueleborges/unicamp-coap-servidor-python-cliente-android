@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CoAP IoT</string>
+    <string name="server_title">Servidor CoAP</string>
+    <string name="hint_ip">IP do servidor (ex.: 192.168.1.63)</string>
+    <string name="btn_discover">Descobrir Recursos</string>
+    <string name="btn_observe_cpu">Observar CPU</string>
+    <string name="btn_stop_observe">Parar Observe</string>
+    <string name="btn_send_message">Enviar mensagem (tela)</string>
+    <string name="btn_send_log">Registrar em log</string>
+    <string name="hint_message">Texto para atuador</string>
+    <string name="section_resources">Recursos</string>
+    <string name="section_output">Resposta</string>
+    <string name="section_extra">Parte D — extras</string>
+    <string name="btn_uptime">Uptime</string>
+    <string name="btn_time">Hora</string>
+    <string name="btn_hostname">Hostname</string>
+    <string name="btn_humidity">Umidade</string>
+    <string name="btn_light">Luminosidade</string>
+</resources>

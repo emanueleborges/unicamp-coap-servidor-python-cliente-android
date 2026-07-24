@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.venv-pdf/
+
+# Android / Gradle
+.gradle/
+**/build/
+local.properties
+*.iml
+.idea/
+.kotlin/
+
+# OS / secrets
+.DS_Store
+*.apk
+*.aab
+.env
+*.log
+!coap_iot_lab/logs/.gitkeep

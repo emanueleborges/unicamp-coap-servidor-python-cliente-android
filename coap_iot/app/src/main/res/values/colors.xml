@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FF07131A</color>
+    <color name="ink_elevated">#FF0C1F2A</color>
+    <color name="ink_line">#FF1A3A48</color>
+    <color name="mist">#FFB7C9D1</color>
+    <color name="paper">#FFF2F7F4</color>
+    <color name="lime">#FFB6F500</color>
+    <color name="cyan">#FF3DE7C3</color>
+</resources>

@@ -1,0 +1,49 @@
+---
+pid: 83541
+cwd: "/Users/emanuelborges/Projetos/unicamp-projeto"
+command: "cd coap_iot_lab && .venv/bin/python run_server.py"
+started_at: 2026-07-24T19:36:19.812Z
+running_for_ms: 1200449  
+---
+2026-07-24 15:36:20 | INFO | server | Inicializando servidor CoAP 'coap-iot-lab-node'...
+2026-07-24 15:36:20 | INFO | server | Servidor CoAP ativo em coap://192.168.1.8:5683
+2026-07-24 15:36:20 | INFO | server | Recursos principais registrados.
+2026-07-24 15:36:20 | INFO | server | Use Ctrl+C para encerrar.
+
+============================================================
+[TELA REMOTA] ola
+============================================================
+
+2026-07-24 15:49:09 | INFO | actuators.message | Mensagem exibida na tela: ola
+
+============================================================
+[TELA REMOTA] raspbwrry
+============================================================
+
+2026-07-24 15:51:01 | INFO | actuators.message | Mensagem exibida na tela: raspbwrry
+
+============================================================
+[TELA REMOTA] raspbwrry
+============================================================
+
+2026-07-24 15:51:15 | INFO | actuators.message | Mensagem exibida na tela: raspbwrry
+
+============================================================
+[TELA REMOTA] 192.168.1.8
+============================================================
+
+2026-07-24 15:51:39 | INFO | actuators.message | Mensagem exibida na tela: 192.168.1.8
+
+============================================================
+[TELA REMOTA] teste
+============================================================
+
+2026-07-24 15:52:19 | INFO | actuators.message | Mensagem exibida na tela: teste
+2026-07-24 15:53:44 | INFO | actuators.log | Log registrado: teste
+
+============================================================
+[TELA REMOTA] Ola+Pratica3+CoAP
+============================================================
+
+2026-07-24 15:56:05 | INFO | actuators.message | Mensagem exibida na tela: Ola+Pratica3+CoAP
+2026-07-24 15:56:10 | INFO | actuators.log | Log registrado: Ola+Pratica3+CoAP
